@@ -29,12 +29,12 @@ Joan Valiente Lorite
 
 ## Index ##
 
-[General analysis](https://github.com/Dtotoro27/Watermelon-Squad/wiki/General-Analysis)
+[General analysis](https://github.com/Acaree/WatermelonSquad/wiki/General-Analysis)
 
-[Design](https://github.com/Dtotoro27/Watermelon-Squad/wiki/Design)
+[Design](https://github.com/Acaree/WatermelonSquad/wiki/Design)
 
-[UI](https://github.com/Dtotoro27/Watermelon-Squad/wiki/UI)
+[UI](https://github.com/Acaree/WatermelonSquad/wiki/UI-(User-Interface)
 
-[Audio](https://github.com/Dtotoro27/Watermelon-Squad/wiki/Audio)
+[Audio](https://github.com/Acaree/WatermelonSquad/wiki/Audio)
 
-[Art](https://github.com/Dtotoro27/Watermelon-Squad/wiki/Art)
+[Art](https://github.com/Acaree/WatermelonSquad/wiki/Art)
